@@ -1,17 +1,20 @@
-1. Authentication
-     * sign-up/sign-in
-     * Password_digest, session_token, etc
-2. Hosting on Heroku
-3. User CRUD
-     * Create user
-     * Get user/s
-     * Update user-info
-     * Destroy user
-4. Upload new song to database
-     * Get AWS to work
-     * File upload system
-5. Browse all songs in database
-6. Browse all playlists in database
-7. Create playlist
-     * Add songs to playlist
+### 1. Hosting (upon completion)
+### 2. New Account creation, login, demo login (11/08, 2 days)
+     * users can sign up, sign-in, sign-out
+     * users can view the site without logging-in, but cannot listen to music
+     * users can also use a demo-login
+### 3. Songs (11/11, 3 days)
+     * logged-in users can upload a song 
+     * logged-in users can edit their own songs
+     * logged-in users can like songs
+### 4. Playlists (11/15, 2 days)
+     * logged-in users can create playlists and add songs to them
+     * logged-in users can edit the information of their own playlists
+### 5. Feed/Profile (11/18, 3 days)
+     * users can see a feed of all playlists in the database
+     * users can see a feed of all songs in the database
+     * users have a public profile with all their songs and playlists
+### 6. Search Songs/Playlists (11/20, 2 days)
+     * users can search for any songs and playlists, but they must be logged-in to listen to them
+### Production ReadMe(11/21, 1/2 days)
 
