@@ -2,7 +2,9 @@ Welcome to the not-ify wiki!
 
 # Not-ify proposal
 
+[Not-ify Live (link not active yet)](#)
 
-[Feature List](https://github.com/DispicableLee/not-ify/wiki/Feature-List)
 
-[Database Schema](https://github.com/DispicableLee/not-ify/wiki/Database-Schema)
+* [Feature List](https://github.com/DispicableLee/not-ify/wiki/Feature-List)
+
+* [Database Schema](https://github.com/DispicableLee/not-ify/wiki/Database-Schema)
