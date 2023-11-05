@@ -8,3 +8,5 @@ Welcome to the not-ify wiki!
 * [Feature List](https://github.com/DispicableLee/not-ify/wiki/Feature-List)
 
 * [Database Schema](https://github.com/DispicableLee/not-ify/wiki/Database-Schema)
+
+[Sample State](https://github.com/DispicableLee/not-ify/wiki/Sample-State)
