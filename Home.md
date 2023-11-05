@@ -9,4 +9,4 @@ Welcome to the not-ify wiki!
 
 * [Database Schema](https://github.com/DispicableLee/not-ify/wiki/Database-Schema)
 
-[Sample State](https://github.com/DispicableLee/not-ify/wiki/Sample-State)
+* [Sample State](https://github.com/DispicableLee/not-ify/wiki/Sample-State)
