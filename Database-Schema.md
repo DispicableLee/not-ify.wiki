@@ -25,6 +25,7 @@ column_name | datatype | details
 -- | -- | --
 id | bigint | Not_null, primary Key
 name | string | not_null
+url | string |not_null
 uploader_id | integer | Not_null, indexed, unique, foreign_key:{to_table: :users}
 created_at | datetime | not_null
 updated_at | datetime | not_null
