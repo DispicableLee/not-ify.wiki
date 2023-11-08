@@ -6,15 +6,15 @@
 ## API Endpoints
 
 ### `User`
-* POST /api/users - creates a user/sign-up
-* GET /api/users/:id - gets one user
-* PATCH /api/users/:id - updates a user
-* DELETE /api/users/:id - deletes a user
+* `POST /api/users` - creates a user/sign-up
+* `GET /api/users/:id` - gets one user
+* `PATCH /api/users/:id` - updates a user
+* `DELETE /api/users/:id` - deletes a user
 
 ### `Session`
-* GET /api/session - restore session
-* POST /api/session - log in
-* DELETE /api/session - log out
+* `GET /api/session` - restore session
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
 
 ### `Track`
 * `POST - /api/tracks` - creates a track
