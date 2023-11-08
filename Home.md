@@ -10,3 +10,5 @@ Welcome to the not-ify wiki!
 * [Database Schema](https://github.com/DispicableLee/not-ify/wiki/Database-Schema)
 
 * [Sample State](https://github.com/DispicableLee/not-ify/wiki/Sample-State)
+
+* [Front-End Routes](https://github.com/DispicableLee/not-ify/wiki/Front-End-Routes-and-Components)
