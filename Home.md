@@ -12,3 +12,5 @@ Welcome to the not-ify wiki!
 * [Sample State](https://github.com/DispicableLee/not-ify/wiki/Sample-State)
 
 * [Front-End Routes](https://github.com/DispicableLee/not-ify/wiki/Front-End-Routes-and-Components)
+
+* [BackEnd Routes](https://github.com/DispicableLee/not-ify/wiki/BackEnd-Routes)
