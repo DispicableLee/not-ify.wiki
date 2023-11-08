@@ -1,7 +1,7 @@
 # FrontEnd Routes
 
 
-* /
+* `/`
     * Splash
 * /signup
     * SignUpForm
