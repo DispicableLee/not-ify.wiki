@@ -12,6 +12,7 @@ Not-ify, a Spotify clone, is a music streaming application that allows users to 
      * logged-in users can edit their own songs
      * logged-in users can like songs
 * ### 4. Playlists (11/15, 2 days)
+     * CRUD feature
      * logged-in users can create playlists and add songs to them
      * logged-in users can edit the information of their own playlists
 * ### 5. Feed/Profile (11/18, 3 days)
