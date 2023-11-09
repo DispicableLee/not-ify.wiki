@@ -9,15 +9,11 @@
                 id: 1,
                 name: "Robert Lee",
                 Username: "DispicableLee",
-                tracks: [1,2],
-                playlists: [1,2]
             },
             2:{
                 id: 2,
                 name: "Bob",
                 Username: "another bob",
-                tracks: [3,4],
-                playlists: [3,4]
             }
         }
         tracks: {
@@ -25,14 +21,12 @@
                 name: "song blah blah",
                 uploaderId: 1,
                 url: "someurl"
-                likes:[1,2,3]
 
             },
             2:{
                 name: "song blah blah",
                 uploaderId: 1,
                 url: "someurl"
-                likes:[]
             },
             3:{
                 name: "song blah blah",
