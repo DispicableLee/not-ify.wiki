@@ -42,7 +42,7 @@ column name      | data type | details
 * `playlist_id` references `playlists`
 * `album_id` references `albums`
 * `belongs_to :users`
-* `has_many :likes as likable`
+* `has_many :likes` as `likable`
  
 
 
@@ -63,7 +63,7 @@ column name       | data type| details
 * `user_id` references `users`
 * `Belongs_to: user`
 * `has_many tracks`
-* `has_many :likes as likable`
+* `has_many :likes` as `likable`
 
 # `albums`
 column name   | data type | details
