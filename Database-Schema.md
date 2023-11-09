@@ -41,7 +41,8 @@ column name      | data type | details
 * `uploader_id` references `users`
 * `playlist_id` references `playlists`
 * `album_id` references `albums`
-* `belongs_to :users`
+* `belongs_to :uploader`
+* `belongs_to :album`
 * `has_many :likes` as `likable`
  
 
@@ -75,6 +76,7 @@ column name   | data type | details
 `updated_at`      | datetime | not_null
 * index on uploader_id
 * `uploader_id references :users`
+*`has_many :tracks`
 
 
 
