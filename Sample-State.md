@@ -1,9 +1,9 @@
 ```
 {
-    entities:{
-        session: {
+    session: {
             sessionToken:"..."
-        };
+        },
+    entities:{
         users:{
             1:{
                 id: 1,
@@ -116,6 +116,5 @@
         trackForm: ["track must have a name"],
         playlistForm: ["playlist must have a name"]
     }
-    session: {}
 }
 ```
