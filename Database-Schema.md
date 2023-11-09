@@ -6,10 +6,10 @@
 column name | data type | details
 ----------------- | -------- | ------------------------
 `id`              | bigint   | not_null, primary_key
-`Username`        | string   | not_null, indexed, unique
+`username`        | string   | not_null, indexed, unique
 `email`           | string   | not_null, indexed, unique
 `session_token`   | string   | not_null, indexed, unique
-`Password_digest` | string   | not_null
+`password_digest` | string   | not_null
 `bio`             | text     | 
 `created_at`      | datetime | not_null
 `updated_at`      | datetime | not_null
@@ -30,15 +30,19 @@ column name      | data type | details
 `id`             | bigint    | not_null, primary Key
 `uploader_id`    | integer   | not_null, indexed, foreign_key
 `playlist_id`    | integer   | indexed, foreign_key
+`album_id`       | integer   | indexed, foreign_key
 `name`           | string    | not_null, indexed
 `url`            | string    | not_null
 `created_at`     | datetime  | not_null
 `updated_at`     | datetime  | not_null
 * index on `uploader_id`
 * index on `playlist_id`
+* index on `album_id`
 * `uploader_id` references `users`
 * `playlist_id` references `playlists`
+* `album_id` references `albums`
 * `belongs_to :users`
+* `has_many :likes as likable`
  
 
 
@@ -59,6 +63,18 @@ column name       | data type| details
 * `user_id` references `users`
 * `Belongs_to: user`
 * `has_many tracks`
+* `has_many :likes as likable`
+
+# `albums`
+column name   | data type | details
+-----------   | --------- | --------
+`id`          | bigint    | not_null, primary key
+`uploader_id` | integer   | not_null, indexed, foreign_key
+`title`       | string    | not_null, indexed, unique
+`created_at`      | datetime | not_null
+`updated_at`      | datetime | not_null
+* index on uploader_id
+* `uploader_id references :users`
 
 
 
@@ -72,7 +88,7 @@ column name    | datatype | details
 `likable_id`   | integer  | not_null, indexed
 `created_at`   | datetime | not_null
 `updated_at`   | datetime | not_null
-* `belongs_to likable, as polymorphic`
+* `belongs_to :likable, polymorphic: true`
 * `belongs_to :user`
 * `likable_id` references `likable`
 * `user_id` references `users`
