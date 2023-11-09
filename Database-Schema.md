@@ -29,7 +29,7 @@ column name      | data type | details
 -------------    | --------  | -----------
 `id`             | bigint    | not_null, primary Key
 `uploader_id`    | integer   | not_null, indexed, foreign_key
-`playlist_id`    | integer   | indexed, foreign_key
+`playlists`      | array     | indexed, foreign_key
 `album_id`       | integer   | indexed, foreign_key
 `name`           | string    | not_null, indexed
 `url`            | string    | not_null
