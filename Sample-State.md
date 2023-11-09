@@ -1,7 +1,7 @@
 ```javascript...
 {
     session: {
-            sessionToken:"..."
+            currentUser:"..."
         },
     entities:{
         users:{
@@ -9,8 +9,6 @@
                 id: 1,
                 name: "Robert Lee",
                 Username: "DispicableLee",
-                passwordDigest: "...",
-                sessionToken: "...",
                 tracks: [1,2],
                 playlists: [1,2]
             },
@@ -18,8 +16,6 @@
                 id: 2,
                 name: "Bob",
                 Username: "another bob",
-                passwordDigest: "...",
-                sessionToken: "...",
                 tracks: [3,4],
                 playlists: [3,4]
             }
@@ -42,13 +38,11 @@
                 name: "song blah blah",
                 uploaderId: 2,
                 url: "someurl"
-                likes:[]
             },
             4:{
                 name: "song blah blah",
                 uploaderId: 2,
                 url: "someurl"
-                likes:[]
             }
         }
         playlists: {
