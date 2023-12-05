@@ -2,7 +2,7 @@ Welcome to the not-ify wiki!
 
 # Not-ify proposal
 
-[Not-ify Live (link not active yet)](#)
+[Live](https://notify-58lu.onrender.com)
 
 
 * [Feature List](https://github.com/DispicableLee/not-ify/wiki/Feature-List)
